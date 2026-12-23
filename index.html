@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Balls</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div class="stat">Score: <span id="score">0</span></div>
+            <div class="stat lives">Lives: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+
+    <div id="startScreen" class="overlay">
+        <h1>Catch the Balls</h1>
+        <p>Catch the falling balls! Avoid the bombs.</p>
+        <p>Use &larr; &rarr; arrow keys or move your mouse to move the paddle.</p>
+        <p>Catch 3 bombs and it's Game Over.</p>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="gameOver" class="overlay hidden">
+        <h1>GAME OVER</h1>
+        <p id="finalScore">Final Score: 0</p>
+        <button onclick="resetGame()">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
